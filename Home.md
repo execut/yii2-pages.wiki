@@ -1,2 +1,2 @@
 Select language:
-1. [Russian](rus)
+1. [Russian](ru)
