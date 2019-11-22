@@ -1,1 +1,2 @@
-Welcome to the yii2-pages wiki!
+Select language:
+1. (Russian)[rus]
